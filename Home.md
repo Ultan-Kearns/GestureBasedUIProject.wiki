@@ -1,7 +1,7 @@
 # Gesture Based UI Project by Ultan Kearns & Paul Kenny
 ## Lecturer: Damien Costello
 ### This project was produced for a module at GMIT
-<img src = "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.galwaychamber.com%2Fwp-content%2Fuploads%2F2016%2F01%2Fgmit.jpg&f=1&nofb=1" alt="Logo of GMIT" width="100vw"/>
+<img src = "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.galwaychamber.com%2Fwp-content%2Fuploads%2F2016%2F01%2Fgmit.jpg&f=1&nofb=1" alt="Logo of GMIT" width="500px" height="400px"/>
 
 ***
 

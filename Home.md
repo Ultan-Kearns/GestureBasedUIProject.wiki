@@ -1,10 +1,16 @@
 # Gesture Based UI Project by Ultan Kearns & Paul Kenny
-
+## About Project
+This is a fourth year project made by Paul and I for the module Gesture Based UI Development.  In This project we aim to provide the user with the following:
+* A UI that looks good and gesture based controls that feel intuitive
+* A fun and challenging experience that will help train the users memory
+* A blast from the past with a nostalgic feel
 ## A Memory Game based on Simon
 This project will utilize a Myo Armband and will be based on the 1978 game Simon which is a memory game where the user has to remember a number of colours and repeat them after being shown them by the game.  The game has a simple premise but will become more difficult as the user progresses through harder and harder colour patterns.  The patterns will be made up of a series of colours and sounds, and each gesture for the Myo armband will correspond to a colour.
-
+<br/>
+Image of Simon
 ![An Image of the game](https://upload.wikimedia.org/wikipedia/commons/c/cd/Simon_Electronic_Game.jpg)
-
+<br/>
+Image of Myo Armband
 ![Image of Myo Armband](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fs3.amazonaws.com%2Fmedia.nngroup.com%2Fmedia%2Feditor%2F2015%2F07%2F27%2Fmyoblack-square.png&f=1&nofb=1)
 
 ## Why We Chose This Project

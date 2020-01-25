@@ -1,4 +1,10 @@
 # Gesture Based UI Project by Ultan Kearns & Paul Kenny
+## Lecturer: Damien Costello
+### This project was produced for a module at GMIT
+![GMIT LOGO](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.galwaychamber.com%2Fwp-content%2Fuploads%2F2016%2F01%2Fgmit.jpg&f=1&nofb=1)
+
+***
+
 ## About Project
 This is a fourth year project made by Paul and I for the module Gesture Based UI Development.  In This project we aim to provide the user with the following:
 * A UI that looks good and gesture based controls that feel intuitive

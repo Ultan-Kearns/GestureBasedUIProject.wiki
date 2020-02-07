@@ -15,7 +15,7 @@ Myself and Paul met in a library room to design this game, we talked about vario
 + Ultan 
   - wrote up the Wiki and readme
   - Got basic main menu setup using the Kirvy graphics library
-
+  - Setup Kanban Board for visualized workflow.
 + Paul
 
 

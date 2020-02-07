@@ -13,8 +13,8 @@ Myself and Paul met in a library room to design this game, we talked about vario
 
 ## How we divided work
 + Ultan 
- - wrote up the Wiki and readme
- - Got basic main menu setup using kirvy
+  - wrote up the Wiki and readme
+  - Got basic main menu setup using the Kirvy graphics library
 
 + Paul
 

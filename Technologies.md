@@ -1,10 +1,10 @@
 # Technologies We Used In This Project
 
 ## What We Used
-We used a Myo Armband for this project as it allowed us to program controls for the user which they could then utilize by moving their arms.  The Myo Armband works by having a series of gestures which can then be mapped to corresponding with a particular colour.  The Myo Armband provides 5 gestures in total:
-<br/>
-![Image of gestures](https://www.researchgate.net/profile/Diego_Faria2/publication/328676359/figure/fig4/AS:688256534446082@1541104553507/Myo-armband-sensor-by-Thalmic-labs-The-bottom-images-present-the-possibilities-for.png)
-<br/>
-## Why The Myo Armband
-The Myo Armband seemed perfect for this game as it had a perfect number of gestures for this game, as we need one gesture for each colour and another to access the pause menu.
-## What We Thought of The Myo Armband
+We decided to use a library in python for speech recognition [Link to Library](https://pypi.org/project/SpeechRecognition/).  We have never used this library before and neither of us are familiar with speech recognition
+but we decided it would be a fun challenge to learn these new libraries.
+## Speech Recognition
+We decided to use speech recognition as not everyone may be able to utilize various gesture-based technologies which require movement or a large amount but a lot of people can utilize their voice and it was with this in mind that we decided on Speech Recognition.
+## What We Thought of Speech Recognition
++ Ultan
++ Paul

@@ -13,10 +13,16 @@ Myself and Paul met in a library room to design this game, we talked about vario
 
 ## How we divided work
 + Ultan 
+  - Brainstormed concepts for project
   - wrote up the Wiki and readme
   - Got basic main menu setup using the Kirvy graphics library
-  - Setup Kanban Board for visualized workflow.
+  - Setup Kanban Board for visualized workflow
+  - Setup milestones and a few issues
 + Paul
+  - Brainstormed concepts for project
+  - Arranged brainstorming sessions
+  - Worked on game logic
+
 
 
 

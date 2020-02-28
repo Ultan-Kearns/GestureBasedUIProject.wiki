@@ -10,10 +10,14 @@ Main menu contains five options for selection: Start, Level, Difficulty, Credits
 - "Credits" displays the authorship, references and resources used.
 - "Exit" quits the program.
 
+![Main menu UI mockup](https://raw.githubusercontent.com/Ultan-Kearns/GestureBasedUIProject/master/docs/img/main-menu.svg)
+
 ### In-Game Menu
 
 In-game menu is overlayed on the game, pausing game state. Two options are shown: Continue and Main Menu.
 
 - "Continue" removes the overlay menu and resumes game state.
 - "Main Menu" returns user to the main menu, deleting game state.
+
+![In-game menu UI mockup](https://raw.githubusercontent.com/Ultan-Kearns/GestureBasedUIProject/master/docs/img/in-game-menu.svg)
 

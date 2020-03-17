@@ -18,6 +18,10 @@ Myself and Paul met in a library room to design this game, we talked about vario
   - Got basic main menu setup using the Kirvy graphics library
   - Setup Kanban Board for visualized workflow
   - Setup milestones and a few issues
+  - Got voice recognition working
+  - Designed main game board
+  - Did game logic(Board, patterns, threads etc)
+  - Wrote LaTex Documentation
 + Paul
   - Brainstormed concepts for project
   - Arranged brainstorming sessions

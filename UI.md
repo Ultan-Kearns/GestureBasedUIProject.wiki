@@ -21,3 +21,6 @@ In-game menu is overlayed on the game, pausing game state. Two options are shown
 
 ![In-game menu UI mockup](https://raw.githubusercontent.com/Ultan-Kearns/GestureBasedUIProject/master/docs/img/in-game-menu.svg)
 
+### Board 
+The board consists of 4 colours red, green, blue and yellow which are contained within a grid layout.
+

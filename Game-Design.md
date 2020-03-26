@@ -29,7 +29,7 @@ Myself and Paul met in a library room to design this game, we talked about vario
 + Paul
   - Brainstormed concepts for project
   - Arranged brainstorming sessions
-  - Worked on game logic
+
 
 
 

@@ -22,6 +22,10 @@ Myself and Paul met in a library room to design this game, we talked about vario
   - Designed main game board
   - Did game logic(Board, patterns, threads etc)
   - Wrote LaTex Documentation
+  - recorded audio
+  - worked on getting audio library working
+  - got most of the functionality of application working - voice recognition, game logic, threads, and audio
+
 + Paul
   - Brainstormed concepts for project
   - Arranged brainstorming sessions
